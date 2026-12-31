@@ -1,0 +1,11 @@
+modul,sorok,ciklomatikus,valtozasok,szerzok,lefedettseg
+billing/szamlazo.py,2700,62,58,7,18
+auth/token.py,450,9,10,2,85
+ui/gombok.py,300,5,6,1,90
+export/pdf.py,900,18,20,3,60
+core/utemezo.py,2400,55,49,6,25
+util/datum.py,120,3,2,1,95
+api/vegpontok.py,1100,20,25,4,55
+log/naplo.py,200,4,5,1,88
+search/index.py,2100,48,44,6,30
+mail/sablon.py,350,6,8,2,80
